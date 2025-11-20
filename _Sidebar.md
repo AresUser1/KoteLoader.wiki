@@ -7,5 +7,5 @@
   * [**4. Продвинутые Модули (Классы)**](https://www.google.com/search?q=https://github.com/AresUser1/KoteLoader/wiki/4.-Advanced-Modules-\(Class-Based\))
   * [**5. Механика Загрузчика (Тех. Детали)**](https://github.com/AresUser1/KoteLoader/wiki/5.-The-Loader-and-Registries)
   * [**6. Публикация и Обновления**](https://github.com/AresUser1/KoteLoader/wiki/6.-Publishing-and-Updating)
-  * [**7. Система Твинков (Multi-Account)**](https://www.google.com/search?q=https://github.com/AresUser1/KoteLoader/wiki/7.-Twin-System-\(Multi%25E2%2580%2590Account\))
+  * [**7. Система Твинков (Multi-Account)**](https://github.com/AresUser1/KoteLoader/wiki/7.-Twin-System-(Multi%E2%80%90Account))
   * [**8. Система Алиасов**](https://github.com/AresUser1/KoteLoader/wiki/8.-Aliases-System)
